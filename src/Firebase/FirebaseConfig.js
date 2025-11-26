@@ -2,14 +2,14 @@ import { initializeApp } from "firebase/app";
 import { getAnalytics } from "firebase/analytics";
 import { getFirestore } from "firebase/firestore";
 
-const firebaseConfig = {
-  apiKey: "AIzaSyBIhBiO3flFpAcL2Fm_Ef22QQo6udFp5b4",
-  authDomain: "react-netflix-eb4f0.firebaseapp.com",
-  projectId: "react-netflix-eb4f0",
-  storageBucket: "react-netflix-eb4f0.appspot.com",
-  messagingSenderId: "29045190704",
-  appId: "1:29045190704:web:a7c74bd778aa5f993c7df5",
-  measurementId: "G-9TB7LL3YPM",
+const firebaseConfig = { 
+  apiKey : "AIzaSyA0woYw4YNjnhGjuX3xqPG-rV6xeo66sWw" , 
+  authDomain : "netflix-and.firebaseapp.com" , 
+  projectId : "netflix-and" , 
+  storageBucket : "netflix-and.firebasestorage.app" , 
+  messagingSenderId : "53383350812" , 
+  appId : "1:53383350812:web:eb390a9bc08aef28ba6dd9" , 
+  measurementId : "G-RQST3VKY7N" 
 };
 
 // Initialize Firebase
